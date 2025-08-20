@@ -1,11 +1,12 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { LayoutComponent } from './components/layout/layout/layout';
 
 @Component({
   selector: 'app-root',
-  imports: [],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [CommonModule, LayoutComponent],
+  template: `<app-layout></app-layout>`,
+  styleUrls: ['./app.css']
 })
-export class App {
-  protected readonly title = signal('proyecto_amand_hr');
-}
+export class AppComponent {}

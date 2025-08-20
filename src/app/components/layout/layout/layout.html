@@ -1,0 +1,22 @@
+<div class="layout">
+  <!-- Header -->
+  <header class="header">
+    <app-header></app-header>
+  </header>
+
+  <!-- Contenido principal con aside -->
+  <div class="main-content">
+    <aside class="aside">
+      <app-aside></app-aside>
+    </aside>
+    
+    <main class="content">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <app-footer></app-footer>
+  </footer>
+</div>
